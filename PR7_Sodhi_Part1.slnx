@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp_FirstApp/ConsoleApp_FirstApp.csproj" />
+  <Project Path="DotNetDebugging/DotNetDebugging.csproj" />
+  <Project Path="GetStartedDebugging/GetStartedDebugging.csproj" />
+</Solution>
