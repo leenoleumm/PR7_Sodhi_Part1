@@ -12,7 +12,7 @@ class ArrayExample
             name += letters[i];
             a[i] = i + 1;
             SendMessage(name, a[i]);
-        }
+        } 
         Console.ReadKey();
     }
 
@@ -20,4 +20,7 @@ class ArrayExample
     {
         Console.WriteLine("Hello, " + name + "! Count to " + msg);
     }
+
+    //отладка проведена
+
 }
